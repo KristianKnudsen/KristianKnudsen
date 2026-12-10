@@ -1,9 +1,7 @@
-### Hi, I'm Kristian 👋
+Hi, I'm Kristian. I finished my master's in computer science at NTNU in 2026, and I mostly work with AI and machine learning.
 
-Computer science graduate (MSc, NTNU 2026), mostly working with AI and machine learning.
+My thesis looked at how quantization affects running LLMs locally with TensorRT-LLM. The code is in [msc-trt](https://github.com/KristianKnudsen/msc-trt).
 
-- 🎓 **Thesis:** benchmarked weight and KV-cache quantization for local LLM inference with TensorRT-LLM ([msc-trt](https://github.com/KristianKnudsen/msc-trt))
-- 🖥️ **Self-hosting:** I run my own VPS with a mail server, single sign-on and a self-hosted AI chat stack
-- 🧩 **Side projects:** puzzle and CTF tools, automation, home-lab software
+Outside of that I run my own server and build small tools when something annoys me enough.
 
-🌐 [kristianknudsen.no](https://kristianknudsen.no)
+[kristianknudsen.no](https://kristianknudsen.no)
