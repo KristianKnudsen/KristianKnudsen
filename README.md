@@ -7,4 +7,4 @@ I finished my master's in computer science at NTNU in 2026, and I mostly work wi
 - [msc-trt](https://github.com/KristianKnudsen/msc-trt): my thesis, on how quantization affects running LLMs locally with TensorRT-LLM
 - [Aon-KillSwitch](https://github.com/KristianKnudsen/Aon-KillSwitch): solves Aon's deductive reasoning tests straight from the screen
 
-More about me at [kristianknudsen.no](https://kristianknudsen.no).
+My website: [kristianknudsen.no](https://kristianknudsen.no)
